@@ -3,7 +3,6 @@ import About from './components/About';
 import Interests from './components/Interests';
 import Projects from './components/Projects';
 import SocialLinks from './components/SocialLinks';
-import logo from './logo.svg';
 import './App.css';
 
 const gradients = {
